@@ -28,7 +28,7 @@ password.
 An added benefit of this is you could send funds to an email address instead
 of a public key. This makes it easier and more idiot proof to send funds between wallets (must enforce email uniqueness).
 
-## Proof-of-Email
+## Proof-of-Email Consensus Algorithm
 Proof-of-email (PoE) is similar to delegated-proof-of-stake (DPoS). But instead of "votes" weighted by the amount of coins a witness has, "votes" are allowed by the confirmation of an email sent by a witness (confirmation details below). Any and all emails are confirmed by the wallet owner, and the transaction fee and minted coins are split evenly between the cemail senders that were confirmed by the wallet owner. This also gives the community the ability to pick and choose which witnesses they want to give the reward to, empowering them to effectively push out a witness(es) from the delegates. This also solves a common complaint of DPoS where it tends to make the developers richer. Emails sent by delegates must use [hashcash](http://www.hashcash.org/) to protect against spamming. Any clients should ignore emails sent without this proof-of-work in the email content.
 A minimum of 6(?) emails must be confirmed in order to complete a confirmation (this may be configurable per wallet, to be a larger number, with an upper limit). The ensures that a single witness doesn't have the power to move funds from a wallet even if they have stolen another user's private key. The 6th (or last) confirmed email is the witness who actually commits the actual block to the blockchain. A custom email client can be developed to make confirming these messages easy and fast.
 
