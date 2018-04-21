@@ -4,10 +4,9 @@ This is a specification for implementing a cryptocurrency that enforces two-fact
 Each wallet needs a publicly known email address associated with which is
 signed with the private key of the wallet. This is stored within the
 blockchain (or possibly off-chain on a separate chain). This email address can
-be changed with a private key, but email addresses declared in the last X blocks are disregarded.
+be changed with a private key, but email addresses changed in the last X blocks are disregarded.
 This ensures that a hacker cannot just change the email address to their own
-address and transfer funds. It would enforce a delay before when the new email
-the address takes effect (ie 14 days), giving the owner of
+address and transfer funds. It would enforce a delay before when the new email address takes effect (ie 14 days), giving the owner of
 the wallet a warning of the email change and an opportunity move funds to a new wallet
 before the hacker has an opportunity to steal their funds.
 
