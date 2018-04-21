@@ -1,5 +1,3 @@
-Marvel Coin Informal Whitepaper
-========
 This is a specification for implementing a cryptocurrency that enforces two-factor authentication for any transactions via a new consensus algorithm called "Proof-of-Email" (PoE). This better secures an individual's or enterprise's funds from theft. For more on two-factor authentication (2FA), see [this](https://github.com/cbarraford/marvel-coin/wiki/Thoughts-on-Two-Factor-Authentication) wiki page. 
 
 ## Email Enabled Wallets
